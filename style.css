@@ -1,0 +1,21 @@
+input[type=submit]:hover,
+input[type=submit]:focus{
+    background:rgb(5, 182, 49);
+}
+
+input[type=reset]:hover,
+input[type=reset]:focus{
+    background:rgb(211, 5, 5);
+}
+
+input,select{
+    display:block;
+    width:100%;
+    font-size: 20px;
+    padding: 0.3em;
+    background-color:#fbfbfb;
+    border: solid 1px #ccc;
+    resize: vertical;
+    border-radius: 10px;
+    margin: 0.1em;
+}
